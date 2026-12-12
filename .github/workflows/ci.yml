@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   CI:
-    uses: beam-bots/.github/.github/workflows/elixir-ci.yml@46b83b6f4e0afdc2867c639385611b62c0386ef5 # main
+    uses: beam-bots/.github/.github/workflows/elixir-ci.yml@e7c0cdb4489fe3c1069e52f8d281c14bebd2cc3a # main
     with:
       # `nerves_runtime` reaches `nerves_uevent`, which builds C against libmnl,
       # and `vintage_net_wifi` builds against libnl-genl. Both are optional
